@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Shop Anyen</title>
+<link rel="stylesheet" href="style/dinhdan.css">
+</head>
+
+<body>
+
+<header class="header">
+    <div class="logo">Shop<span>Anyen</span></div>
+    <input type="text" placeholder="Nhập tên sản phẩm cần tìm...">
+    <button>Tìm kiếm</button>
+</header>
+
+<nav class="menu">
+    <a href="index.html">Trang chủ</a>
+    <a href="#">Xe mới</a>
+    <a href="#">Sale Off</a>
+    <a href="huongdanmua.html">Hướng dẫn mua</a>
+    <a href="lienhe.html">Liên hệ</a>
+</nav>
+
+<div class="container">
+
+<aside class="sidebar">
+    <h3>Danh mục sản phẩm</h3>
+    <ul>
+        <li>SYM</li>
+        <li>Honda</li>
+        <li>Yamaha</li>
+        <li>Vespa</li>
+        <li>Xe Trung Quốc</li>
+    </ul>
+</aside>
+
+<main class="content">
+<h2>Các loại xe 50cc</h2>
+
+<div class="products">
+
+<div class="product">
+    <img src="images/cup.jpg" alt="Super Cup 50cc">
+    <h4>Super Cup</h4>
+    <p class="price">26.900.000 đ</p>
+</div>
+
+<div class="product">
+    <img src="images/ex.jpg" alt="EX 50cc">
+    <h4>EX 50</h4>
+    <p class="price">22.480.000 đ</p>
+</div>
+
+<div class="product">
+    <img src="images/wave.jpg" alt="Wave 50cc">
+    <h4>Wave</h4>
+    <p class="price">18.500.000 đ</p>
+</div>
+
+<div class="product">
+    <img src="images/1.jpg" alt="PG-1 50cc">
+    <h4>PG-1</h4>
+    <p class="price">22.240.000 đ</p>
+</div>
+
+<div class="product">
+    <img src="images/sym.jpg" alt="SYM 50cc">
+    <h4>SYM</h4>
+    <p class="price">22.890.000 đ</p>
+</div>
+
+<div class="product">
+    <img src="images/ga.jpg" alt="Xe tay ga 50cc">
+    <h4>Xe tay ga</h4>
+    <p class="price">21.500.000 đ</p>
+</div>
+
+<div class="product">
+    <img src="images/tay ga chupchup.jpg" alt="Gogo 50cc">
+    <h4>Gogo</h4>
+    <p class="price">32.900.000 đ</p>
+</div>
+
+<div class="product">
+    <img src="images/vepa.jpg" alt="Vespa 50cc">
+    <h4>Vespa 50</h4>
+    <p class="price">30.000.000 đ</p>
+</div>
+
+<div class="product">
+    <img src="images/elegant.jpg" alt="Elegant 50cc">
+    <h4>Elegant</h4>
+    <p class="price">23.500.000 đ</p>
+</div>
+
+</div>
+</main>
+</div>
+
+<button id="topButton" onclick="scrollToTop()">Về đầu</button>
+
+<footer class="footer">
+<div>
+    <h4>Hỗ trợ khách hàng</h4>
+    <a href="huongdanmua.html">Hướng dẫn mua</a>
+    <p>Chính sách bảo hành</p>
+</div>
+
+<div>
+    <h4>Sản phẩm nổi bật</h4>
+    <p>Đồ chơi xe 50</p>
+    <p>Phụ tùng xe 50</p>
+</div>
+
+<div>
+    <h4>Liên hệ</h4>
+    <p>Hotline: 0123 456 789</p>
+    <p>Email: anyen@gmail.com</p>
+</div>
+</footer>
+
+<script>
+window.onscroll = function () {
+    const btn = document.getElementById("topButton");
+    btn.style.display = window.scrollY > 200 ? "block" : "none";
+};
+
+function scrollToTop() {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+}
+</script>
+
+</body>
+</html>
